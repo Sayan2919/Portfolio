@@ -42,7 +42,7 @@ export type Stat = {
 }
 
 export const stats: Stat[] = [
-  { value: 5.3, suffix: '+', label: 'Years of Experience' },
+  { value: 6, suffix: '+', label: 'Years of Experience' },
   { value: 70, suffix: '%', label: 'Data Throughput Increase' },
   { value: 80, suffix: '%+', label: 'Accuracy Improvement' },
   { value: 60, suffix: '%', label: 'Turnaround Time Reduction' },
