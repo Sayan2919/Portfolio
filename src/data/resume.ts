@@ -17,7 +17,7 @@ export const profile = {
     'From simulating Indian airspace for ISRO and IISc to architecting the multi-agent AI systems that run in production today.',
   summary:
     'Senior AI engineer and technical lead with over 6 years of experience building production AI systems. Designs multi-agent extraction pipelines, hybrid-search retrieval, and event-driven AI services that convert unstructured documents and natural-language queries into accurate, structured, and searchable outputs. Known for end-to-end ownership from proof of concept to production, translating business requirements into scalable architecture, building human-in-the-loop feedback loops, and leading teams to measurable gains in accuracy, throughput, and turnaround time.',
-  location: 'Kolkata, India',
+  location: 'Bengaluru, India',
   placeOfBirth: 'Kolkata, India',
   dateOfBirth: '29 October 1996',
   nationality: 'Indian',
