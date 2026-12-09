@@ -68,7 +68,7 @@ function ProfilePhoto() {
           <img
             src={src}
             alt={profile.name}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover object-[50%_20%]"
             onError={() => setImgError(true)}
           />
         )}
