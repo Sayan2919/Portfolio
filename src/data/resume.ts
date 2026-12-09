@@ -178,8 +178,7 @@ export const experience: ExperienceEntry[] = [
     role: 'Senior ML Engineer | Team Lead',
     org: 'Acuity Analytics',
     start: 'Oct 2024',
-    end: 'Present',
-    current: true,
+    end: 'Sep 2026',
     location: 'Bengaluru, India',
     department: 'BEAT',
     sector: 'Financial and insurance activities',
@@ -216,7 +215,32 @@ export const experience: ExperienceEntry[] = [
     ],
     tags: ['AutoGen', 'AWS Step Functions', 'Lambda', 'Temporal IO', 'RAG', 'Docker', 'CloudWatch', 'A2A'],
     narrative:
-      'Now leading the charge — architecting the multi-agent systems that turn language models into dependable teammates.',
+      'Leading the charge — architecting the multi-agent systems that turn language models into dependable teammates.',
+  },
+  {
+    id: 'grazitti',
+    chapter: '05',
+    role: 'Associate Tech Lead',
+    org: 'Grazitti Interactive',
+    start: 'Sep 2026',
+    end: 'Present',
+    current: true,
+    location: 'India',
+    department: 'SearchUnify',
+    sector: 'Information and communication',
+    highlights: [
+      {
+        label: 'Search relevance',
+        detail: 'Improved search relevance by 10% by adding sparse embeddings to a hybrid search pipeline on SearchUnify.',
+      },
+      {
+        label: 'Zero-downtime indexing',
+        detail: 'Led the implementation of OpenSearch index aliasing for zero-downtime index switching.',
+      },
+    ],
+    tags: ['OpenSearch', 'Hybrid Search', 'Sparse Embeddings', 'Index Aliasing', 'Kafka'],
+    narrative:
+      'Today — sharpening enterprise search at SearchUnify, where retrieval quality and zero-downtime reliability decide whether answers arrive.',
   },
 ]
 
@@ -303,7 +327,7 @@ export const skillCategories: SkillCategory[] = [
     id: 'cloud',
     title: 'Cloud & Orchestration',
     icon: 'cloud',
-    skills: ['AWS (Lambda, ECS, EKS, S3, API Gateway)', 'Docker', 'Temporal IO', 'Git', 'Jenkins'],
+    skills: ['AWS (Lambda, ECS, EKS, S3, API Gateway)', 'Docker', 'Temporal IO', 'Kafka', 'Git', 'Jenkins'],
   },
   {
     id: 'programming',
